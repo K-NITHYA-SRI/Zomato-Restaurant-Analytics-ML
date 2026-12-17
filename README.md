@@ -1,199 +1,326 @@
-# Zomato Restaurant Analytics, Customer Sentiment Analysis and Rating Prediction
+# 🍽️ Zomato Restaurant Analytics, Customer Sentiment Analysis & Rating Prediction
 
-## Project Overview
+An end-to-end Data Analytics and Machine Learning project that explores Hyderabad restaurant data, analyzes customer opinions, predicts review rating categories, and presents insights through an interactive Streamlit dashboard.
 
-This project analyzes Hyderabad restaurant data using Python, Machine Learning, and Natural Language Processing (NLP).
+## 📌 Project Overview
 
-It combines restaurant metadata and historical customer reviews to explore restaurant ratings, analyze customer sentiment, and predict rating categories from review text.
+This project uses restaurant metadata and historical customer reviews from Zomato to perform data cleaning, exploratory data analysis, customer sentiment analysis, and machine learning-based rating category prediction.
 
-An interactive Streamlit dashboard provides visual analytics, restaurant-level insights, review predictions, and PDF report downloads.
+The project also includes an interactive dashboard that allows users to explore restaurant insights, visualize customer sentiment, analyze rating patterns, and predict the sentiment category of a new review.
 
-## Objectives
+**Project Type:** Data Analytics | Machine Learning | NLP | Interactive Dashboard
 
-- Clean and preprocess restaurant and customer review datasets.
-- Perform Exploratory Data Analysis (EDA).
-- Analyze customer sentiment using VADER.
-- Build a Machine Learning model to predict rating categories.
-- Develop an interactive Streamlit dashboard.
-- Generate a downloadable PDF analytics report.
+## 🎯 Objectives
 
-## Technologies Used
+- Analyze restaurant metadata, cuisines, recorded costs, and customer ratings.
+- Perform data cleaning and exploratory data analysis.
+- Understand customer opinions using VADER sentiment analysis.
+- Build a machine learning model to classify reviews into rating categories.
+- Develop an interactive dashboard using Streamlit and Plotly.
+- Generate a PDF report containing important project findings.
 
-- **Programming:** Python
-- **Data Analysis:** Pandas, NumPy
-- **Visualization:** Matplotlib, Seaborn, Plotly
-- **NLP:** VADER Sentiment Analysis, TF-IDF
-- **Machine Learning:** Scikit-learn, Logistic Regression
-- **Web Application:** Streamlit
-- **PDF Generation:** ReportLab
-- **Model Persistence:** Joblib
+## 🛠️ Technologies Used
 
-## Dataset
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Data Analysis | Pandas, NumPy |
+| Data Visualization | Matplotlib, Seaborn, Plotly |
+| Natural Language Processing | VADER Sentiment |
+| Machine Learning | Scikit-learn |
+| Text Feature Extraction | TF-IDF |
+| Classification Algorithm | Logistic Regression |
+| Model Serialization | Joblib |
+| Web Application | Streamlit |
+| PDF Report | ReportLab |
+| Development Environment | Visual Studio Code |
+| Version Control | Git & GitHub |
 
-The project uses two datasets:
+## 📂 Dataset Description
 
-1. Restaurant names and metadata.
-2. Customer restaurant reviews.
+The project uses two CSV datasets:
 
-Dataset overview:
-- 105 restaurants in the metadata dataset.
-- 10,000 original customer review records.
-- 7,446 unique reviewers.
-- 100 restaurants represented in the review dataset.
+1. **Restaurant Metadata**
+   - Restaurant names
+   - Recorded cost
+   - Cuisines
+   - Collections
+   - Restaurant links
+   - Timings
 
-The review data covers May 2016 to May 2019. Therefore, the findings represent historical dataset patterns and should not be interpreted as current restaurant performance.
+2. **Restaurant Customer Reviews**
+   - Restaurant names
+   - Reviewer information
+   - Review text
+   - Customer ratings
+   - Review metadata
+   - Review timestamps
+   - Picture information
 
-## Project Workflow
+### Dataset Summary
 
-### 1. Data Cleaning and Preprocessing
-- Handled missing and duplicate records.
-- Cleaned restaurant names and review text.
-- Converted rating and cost fields into appropriate numeric formats.
-- Parsed review dates.
-- Prepared separate datasets for analysis, sentiment analysis, and rating prediction.
+| Dataset | Records |
+|---|---:|
+| Restaurant Metadata | 105 |
+| Customer Reviews | 10,000 |
+| Unique Restaurants in Reviews | 100 |
+| Unique Reviewers | 7,446 |
 
-### 2. Exploratory Data Analysis
-Created visualizations for:
-- Restaurant cost distribution.
+The review dataset contains historical records from May 2016 to May 2019. Therefore, the analysis represents historical dataset patterns, not current restaurant performance.
+
+Raw datasets are not included in this repository. Place the original CSV files in the `data/` directory before running the project.
+
+## ⚙️ Project Workflow
+
+### 1. Data Collection and Inspection
+- Loaded both CSV datasets using Pandas.
+- Examined dataset dimensions, columns, missing values, duplicates, and data types.
+- Identified matching and unmatched restaurant records.
+
+### 2. Data Cleaning and Preprocessing
+- Handled missing and inconsistent values.
+- Removed duplicate review records.
+- Converted recorded cost and ratings into numeric formats.
+- Cleaned and normalized review text.
+- Parsed review timestamps into date values.
+- Created processed datasets for analysis.
+
+### 3. Exploratory Data Analysis (EDA)
+
+Performed analysis of:
+- Recorded restaurant cost distribution.
 - Customer rating distribution.
 - Top-rated restaurants.
-- Most-reviewed restaurants.
+- Most-reviewed restaurants in the dataset.
 - Cuisine frequency.
 - Restaurant collections.
 - Monthly review activity.
-- Review length distribution.
+- Customer review length distribution.
 
-### 3. Customer Sentiment Analysis
+Generated visualizations and summary CSV files.
 
-Applied VADER to analyze customer review text and classify reviews as Positive, Negative, or Neutral.
+### 4. Customer Sentiment Analysis
 
-Results:
+Implemented VADER sentiment analysis to evaluate customer review text.
+
+Each review is classified into one of three categories:
+
+- Positive
+- Negative
+- Neutral
+
+Generated sentiment scores, restaurant-wise summaries, word clouds, and visualizations.
+
+### 5. Machine Learning – Rating Category Prediction
+
+Developed a text classification pipeline using:
+
+- TF-IDF Vectorization
+- Unigrams and Bigrams
+- Logistic Regression
+- Class Weight Balancing
+- Dummy Classifier Baseline
+
+The model predicts rating categories based on review text:
+
+| Category | Rating Condition |
+|---|---|
+| Negative | Rating below 3 |
+| Neutral | Rating equal to 3 |
+| Positive | Rating above 3 |
+
+A restaurant-grouped train-test split was used to keep reviews from the same restaurant out of both training and testing sets.
+
+### 6. Interactive Streamlit Dashboard
+
+Developed an interactive dashboard with six sections:
+
+1. **Overview** – Project KPIs and overall analytical insights.
+2. **Restaurant Explorer** – Explore restaurant information and comparisons.
+3. **Customer Sentiment** – View positive, negative, and neutral sentiment patterns.
+4. **Rating Insights** – Analyze customer rating distributions and restaurant ratings.
+5. **AI Review Predictor** – Enter a customer review and predict its rating category.
+6. **Reports & About** – Access the generated PDF report and project information.
+
+### 7. PDF Report Generation
+
+Generated a PDF report containing key analytical findings, sentiment results, machine learning performance, and project insights.
+
+## 📊 Key Results
+
+### Customer Sentiment Analysis
 
 | Sentiment | Reviews | Percentage |
 |---|---:|---:|
 | Positive | 7,392 | 74.25% |
 | Negative | 1,846 | 18.54% |
 | Neutral | 717 | 7.20% |
+| **Total** | **9,955** | **100%** |
 
-### 4. Machine Learning – Rating Category Prediction
+Average VADER compound sentiment score: **0.4767**
 
-Developed a text classification pipeline using:
-- TF-IDF vectorization.
-- Logistic Regression.
-- Restaurant-grouped train/test splitting.
+### Machine Learning Model Performance
 
-Rating categories:
-- Negative: Rating below 3.
-- Neutral: Rating equal to 3.
-- Positive: Rating above 3.
-
-Model results on the held-out restaurant test set:
+The Logistic Regression model was evaluated on a held-out group of restaurants.
 
 | Metric | Result |
 |---|---:|
 | Accuracy | 78.07% |
 | Macro Precision | 67.89% |
 | Macro Recall | 70.70% |
-| Macro F1-score | 68.93% |
-| Weighted F1-score | 79.05% |
+| Macro F1-Score | 68.93% |
+| Weighted F1-Score | 79.05% |
 
-The model was evaluated on restaurants not included in the training set to reduce restaurant-level data leakage.
+**Baseline Accuracy:** 62.29%
 
-### 5. Interactive Streamlit Dashboard
+The model performed better than the majority-class baseline on the held-out restaurant test set.
 
-The application includes:
-- Dashboard overview.
-- Restaurant analysis.
-- Customer sentiment analysis.
-- Rating analysis.
-- Customer review prediction.
-- Project information.
-- PDF report download.
+These results describe performance on this dataset and do not guarantee the same performance on new platforms or future reviews.
 
-### 6. PDF Report Generation
-
-Generated a PDF analytics report using ReportLab containing project findings, sentiment analysis, and Machine Learning evaluation results.
-
-## Project Structure
+## 📁 Project Structure
 
 ```text
 Zomato_ML_Capstone/
 │
 ├── data/
 │   └── processed/
+│       ├── cleaned_restaurant_metadata.csv
+│       ├── cleaned_restaurant_reviews.csv
+│       ├── metadata_for_analysis.csv
+│       ├── reviews_for_rating_analysis.csv
+│       └── reviews_for_sentiment_analysis.csv
 │
 ├── visualizations/
+│   ├── 01_cost_distribution.png
+│   ├── 02_rating_distribution.png
+│   ├── 03_top_rated_restaurants.png
+│   ├── 04_most_reviewed_restaurants.png
+│   ├── 05_cuisine_analysis.png
+│   ├── 06_collection_analysis.png
+│   ├── 07_monthly_review_activity.png
+│   └── 08_review_length_distribution.png
 │
 ├── sentiment_analysis/
+│   ├── sentiment_summary.csv
+│   ├── restaurant_wise_sentiment.csv
+│   └── sentiment visualizations
 │
 ├── machine_learning/
+│   ├── classification_report.csv
+│   ├── model_metrics.csv
+│   └── confusion_matrix.png
 │
 ├── models/
+│   └── zomato_rating_category_model.pkl
 │
 ├── reports/
 │   └── Zomato_Analytics_Report.pdf
 │
-├── main.py
 ├── app.py
+├── main.py
 ├── generate_report.py
-└── README.md
+├── requirements.txt
+├── README.md
+└── .gitignore
 ```
 
-## How to Run the Project
+*Note: Customer-level review data, raw datasets, and some generated intermediate files are excluded from version control.*
 
-### 1. Clone the repository
+## 🚀 How to Run the Project
+
+### Prerequisites
+
+- Python 3.12
+- Visual Studio Code
+- Git
+
+### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Zomato_ML_Capstone
+git clone https://github.com/K-NITHYA-SRI/Zomato-Restaurant-Analytics-ML.git
 ```
 
-### 2. Install dependencies
+### Step 2: Navigate to the Project
 
 ```bash
-pip install pandas numpy matplotlib seaborn scipy scikit-learn joblib vaderSentiment wordcloud streamlit plotly reportlab
+cd Zomato-Restaurant-Analytics-ML
 ```
 
-### 3. Run the Streamlit application
+### Step 3: Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+Activate it on Windows:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### Step 4: Install Dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Step 5: Add the Datasets
+
+Place the two original CSV files inside the `data/` directory:
+
+- `Zomato Restaurant names and Metadata.csv`
+- `Zomato Restaurant reviews.csv`
+
+### Step 6: Run the Analysis
+
+```bash
+python main.py
+```
+
+The script runs the analysis stage configured in `main.py`. The processed files and required outputs must be generated before launching the dashboard.
+
+### Step 7: Launch the Dashboard
 
 ```bash
 python -m streamlit run app.py
 ```
 
-### 4. Generate the PDF report
+The application will open in your browser.
+
+### Step 8: Generate the PDF Report
 
 ```bash
 python generate_report.py
 ```
 
-## Key Learning Outcomes
+The report will be saved inside the `reports/` directory.
 
-- Data preprocessing and exploratory analysis.
-- Working with real-world customer review datasets.
-- NLP-based sentiment classification.
-- TF-IDF feature extraction.
-- Machine Learning model development and evaluation.
-- Group-aware model validation.
-- Interactive dashboard development.
-- Automated PDF report generation.
-
-## Limitations
+## ⚠️ Limitations
 
 - The dataset contains historical reviews from 2016–2019.
-- VADER may not accurately interpret sarcasm, context, or local expressions.
-- Rating categories are derived from customer-provided ratings.
-- Model performance on new restaurants or future reviews may differ from the reported test results.
+- VADER is a lexicon-based sentiment analyzer and may not accurately understand sarcasm, context, or local expressions.
+- Customer ratings are subjective opinions.
+- The machine learning model predicts rating categories from review text; it does not predict a restaurant's actual quality.
+- Restaurant-grouped evaluation reduces data leakage, but results may vary on entirely new data sources.
+- Recorded cost values are analyzed as provided; their exact pricing definition has not been independently verified.
 
-## Future Enhancements
+## 🔮 Future Enhancements
 
-- Advanced transformer-based sentiment analysis.
-- Aspect-based sentiment analysis for food, service, and ambience.
-- Restaurant recommendation system.
-- More extensive model comparison and hyperparameter tuning.
-- Integration with updated restaurant datasets.
+- Integrate transformer-based sentiment analysis models.
+- Explore advanced NLP architectures such as BERT.
+- Add aspect-based sentiment analysis for food, service, ambience, and pricing.
+- Incorporate larger and more recent datasets.
+- Deploy the dashboard to a cloud platform.
+- Add more advanced restaurant recommendation capabilities.
 
-## Author
+## 👩‍💻 Author
 
-Computer Engineering Student
+**K Nithya Sri**
 
-**Project:** Zomato Restaurant Analytics, Customer Sentiment Analysis and Rating Prediction
+B.Tech – Computer Engineering
+
+GitHub: [K-NITHYA-SRI](https://github.com/K-NITHYA-SRI)
+
+## ⭐ Acknowledgements
+
+This project was developed as an end-to-end academic and practical learning project using Python, data analytics, natural language processing, machine learning, and interactive dashboard technologies.
