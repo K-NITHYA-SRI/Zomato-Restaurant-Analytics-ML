@@ -1,0 +1,101 @@
+Restaurant,Average_Sentiment,Review_Count,Positive_Reviews,Neutral_Reviews,Negative_Reviews
+AB's - Absolute Barbecues,0.9128430000000001,100,99,0,1
+B-Dubs,0.893624,100,98,0,2
+The Indi Grill,0.868864,100,99,0,1
+Zega - Sheraton Hyderabad Hotel,0.847623,100,96,0,4
+Paradise,0.840984,100,96,1,3
+Mazzo - Marriott Executive Apartments,0.827277,100,95,0,5
+"3B's - Buddies, Bar & Barbecue",0.817134,100,94,1,5
+Flechazo,0.8130200000000001,100,96,0,4
+Prism Club & Kitchen,0.7948860000000001,100,92,1,7
+The Fisherman's Wharf,0.7829219999999999,100,92,2,6
+Over The Moon Brew Company,0.7814190000000001,100,91,0,9
+Feast - Sheraton Hyderabad Hotel,0.7783530000000001,100,94,0,6
+Driven Cafe,0.776712,100,93,2,5
+Cascade - Radisson Hyderabad Hitec City,0.7755960000000001,100,92,0,8
+Chinese Pavilion,0.761579,100,93,2,5
+The Glass Onion,0.758229,100,92,0,8
+Arena Eleven,0.7449317647058824,85,76,0,9
+Barbeque Nation,0.738811,100,92,1,7
+10 Downing Street,0.685176,100,85,2,13
+NorFest - The Dhaba,0.674923,100,86,4,10
+Beyond Flavours,0.6714490000000001,100,85,2,13
+Labonel,0.663296,100,89,1,10
+American Wild Wings,0.6536558441558441,77,66,0,11
+KS Bakers,0.65358,100,89,2,9
+The Old Madras Baking Company,0.648685,100,84,6,10
+The Tilt Bar Republic,0.6467499999999999,100,85,1,14
+Komatose - Holiday Inn Express & Suites,0.63968,100,87,0,13
+Urban Asia - Kitchen & Bar,0.624414,100,84,0,16
+Gal Punjab Di,0.618374,100,86,2,12
+Deli 9 Bistro,0.614204,100,85,1,14
+Frio Bistro,0.6089330000000001,100,83,4,13
+PourHouse7,0.596487,100,79,1,20
+Hyper Local,0.593683,100,82,0,18
+Cafe Eclat,0.59044,100,85,0,15
+Jonathan's Kitchen - Holiday Inn Express & Suites,0.587051,100,82,0,18
+Zing's Northeast Kitchen,0.58297,100,79,2,19
+Hyderabadi Daawat,0.581114,100,78,7,15
+Tiki Shack,0.57011,100,81,1,18
+Squeeze @ The Lime,0.567951,100,80,7,13
+Khaan Saab,0.556833,100,79,2,19
+SKYHY,0.554971,100,81,1,18
+Marsala Food Company,0.553442,100,80,4,16
+The Lal Street - Bar Exchange,0.532202,100,78,3,19
+Karachi Cafe,0.521994,100,74,11,15
+Yum Yum Tree - The Arabian Food Court,0.521169,100,73,10,17
+Collage - Hyatt Hyderabad Gachibowli,0.51921,100,77,0,23
+Olive Garden,0.5146232323232323,99,85,3,11
+Cream Stone,0.5034040000000001,100,81,6,13
+GD's,0.499829,100,75,11,14
+Absolute Sizzlers,0.496453,100,77,3,20
+Pot Pourri,0.48040799999999995,100,78,2,20
+Banana Leaf Multicuisine Restaurant,0.47598799999999997,100,73,11,16
+The Foodie Monster Kitchen,0.47347900000000004,100,74,9,17
+Tempteys,0.46035200000000004,100,76,7,17
+La La Land - Bar & Kitchen,0.459878,100,73,3,24
+Diners Pavilion,0.44966900000000004,100,73,6,21
+T Grill,0.44669800000000004,100,75,2,23
+Pista House,0.430966,100,71,4,25
+Mustang Terrace Lounge,0.428666,100,74,1,25
+Karachi Bakery,0.420622,100,76,11,13
+Shanghai Chef 2,0.405975,100,67,8,25
+Eat India Company,0.401827,100,72,0,28
+Udipi's Upahar,0.377465,100,70,18,12
+13 Dhaba,0.37229500000000004,100,66,18,16
+eat.fit,0.37089799999999995,100,66,9,25
+Momos Delight,0.36988,100,71,8,21
+Biryanis And More,0.362849,100,69,13,18
+Ulavacharu,0.35944499999999996,100,68,7,25
+Shah Ghouse Spl Shawarma,0.35944299999999996,100,69,9,22
+Triptify,0.35735300000000003,100,62,20,18
+Dine O China,0.354953,100,61,16,23
+Faasos,0.344225,100,65,11,24
+Dunkin' Donuts,0.338629,100,71,1,28
+Amul,0.3341232323232323,99,64,20,15
+Being Hungry,0.32545555555555555,99,68,14,17
+Tandoori Food Works,0.32116500000000003,100,66,11,23
+Aromas@11SIX,0.31969200000000003,100,65,11,24
+Sardarji's Chaats & More,0.31113,100,65,9,26
+Royal Spicy Restaurant,0.311053,100,62,24,14
+Club Rogue,0.302946,100,65,2,33
+Mathura Vilas,0.294137,100,64,4,32
+Shah Ghouse Hotel & Restaurant,0.289187,100,62,5,33
+Behrouz Biryani,0.277882,100,60,10,30
+Hyderabad Chefs,0.26054081632653064,98,63,20,15
+Kritunga Restaurant,0.24543099999999998,100,62,19,19
+Al Saba Restaurant,0.24445353535353537,99,58,16,25
+The Chocolate Room,0.21322,100,55,9,36
+Desi Bytes,0.193471,100,55,16,29
+Green Bawarchi Restaurant,0.192015,100,62,13,25
+Hunger Maggi Point,0.15924100000000002,100,51,20,29
+KFC,0.13480999999999999,100,49,18,33
+Pakwaan Grand,0.10122999999999999,100,52,10,38
+Owm Nom Nom,0.093387,100,51,17,32
+Asian Meal Box,0.077251,100,49,12,39
+Delhi-39,0.075816,100,42,24,34
+Domino's Pizza,0.062002020202020204,99,42,29,28
+Hitech Bawarchi Food Zone,0.022032000000000006,100,44,23,33
+Shree Santosh Dhaba Family Restaurant,0.009693,100,38,25,37
+Mohammedia Shawarma,0.007235000000000004,100,43,20,37
+Hotel Zara Hi-Fi,-0.10269,100,35,15,50

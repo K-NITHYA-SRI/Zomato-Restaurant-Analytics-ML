@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Secrets and environment variables
+.env
+.env.*
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.log
+*.tmp
+
+# Raw and processed datasets
+data/*.csv
+data/processed/*.csv
+# Customer-level review data and predictions
+sentiment_analysis/customer_sentiment_results.csv
+machine_learning/test_predictions.csv
+
+# Old duplicate dashboard
+machine_learning/app.py
